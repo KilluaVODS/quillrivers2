@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "quillrivers",
+  "version": "0.1.0",
+  "name": "Quill Rivers",
+  "description": "Draw rivers and lakes with a wand.",
+  "environment": "*",
+  "entrypoints": { "main": ["dev.quillrivers.QuillRivers"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
